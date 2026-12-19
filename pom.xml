@@ -14,8 +14,8 @@
 
     <maven.compiler.release>25</maven.compiler.release>
 
-    <authlete.java.common.version>4.45</authlete.java.common.version>
-    <authlete.java.jakarta.version>2.96</authlete.java.jakarta.version>
+    <authlete.java.common.version>4.55</authlete.java.common.version>
+    <authlete.java.jakarta.version>2.97</authlete.java.jakarta.version>
     <authlete.cbor.version>1.21</authlete.cbor.version>
     <jakarta.servlet-api.version>6.0.0</jakarta.servlet-api.version>
     <jakarta.servlet.jsp.jstl-api.version>3.0.2</jakarta.servlet.jsp.jstl-api.version>
